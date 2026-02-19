@@ -1,0 +1,23 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-display-the-uploaded-upi-qr-code-image-in-the-pre-payment-section-the-qr-code-should-be-rendered-as-a-static-asset-from-frontend-public-assets-generated-upi-qr-code-png",
+      "featureTitle": "Display the uploaded UPI QR code image in the Pre-Payment section. The QR code should be rendered as a static asset from frontend/public/assets/generated/upi-qr-code.png",
+      "files": [
+        "frontend/src/components/PrePayment.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

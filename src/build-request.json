@@ -1,0 +1,42 @@
+{
+  "kind": "build_request",
+  "title": "Add UPI QR code payment integration",
+  "projectName": "Navixa Express",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Display the uploaded UPI QR code image in the Pre-Payment section. The QR code should be rendered as a static asset from frontend/public/assets/generated/upi-qr-code.png",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-last"
+        ],
+        "quotes": [
+          "The user has uploaded 1 image(s): Screenshot_2026-02-19-23-39-43-69_944a2809ea1b4cda6ef12d1db9048ed3.jpg"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The uploaded QR code image is displayed in the Pre-Payment section",
+        "Image is properly sized and centered for easy scanning",
+        "Image loads from frontend/public/assets/generated/upi-qr-code.png"
+      ]
+    }
+  ],
+  "constraints": [
+    "Use the exact QR code image provided by the user",
+    "Do not modify the UPI ID (navixaexpress@indie)",
+    "Maintain existing Pre-Payment section structure and instructions"
+  ],
+  "nonGoals": [
+    "Integrating a payment gateway",
+    "Creating a new QR code",
+    "Modifying other sections of the website"
+  ],
+  "imageRequirements": {
+    "required": [
+      "UPI QR code for navixaexpress@indie payment showing IndusInd Bank logo with PhonePe icon (upi-qr-code.png)"
+    ],
+    "edits": []
+  }
+}

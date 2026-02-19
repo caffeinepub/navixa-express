@@ -1,0 +1,13 @@
+{
+  "frontend/src/App.tsx": "Main application component that wraps the entire app with ThemeProvider and renders the header, hero, about, services, pre-payment, booking form sections, and footer with toast notifications.",
+  "frontend/src/components/Header.tsx": "Sticky header component with Navixa Express branding, navigation links, and CTA buttons for WhatsApp contact and booking.",
+  "frontend/src/components/Hero.tsx": "Hero section with company tagline, key statistics (50+ clients, PAN India coverage), and primary CTA buttons for booking, tracking, and WhatsApp contact with proper Phone icon import.",
+  "frontend/src/components/About.tsx": "About section showcasing Navixa Express company information, mission statement, and four key value propositions with icons and descriptions.",
+  "frontend/src/components/Services.tsx": "Services section displaying seven courier and logistics services offered by Navixa Express in a responsive card grid layout.",
+  "frontend/src/components/PrePayment.tsx": "Pre-payment section displaying the UPI QR code image from assets, UPI ID with copy functionality, and step-by-step payment instructions for prepaid customers.",
+  "frontend/src/components/BookingForm.tsx": "Comprehensive booking form with sender details, receiver details, and shipment details that validates input and redirects to WhatsApp with pre-filled booking message.",
+  "frontend/src/components/Footer.tsx": "Footer component with company info, quick links, contact details, address, and Caffeine.ai attribution with dynamic year and UTM tracking.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file as all functionality is client-side with WhatsApp integration and no backend queries needed.",
+  "frontend/src/index.css": "Global styles with OKLCH color system customized for Navixa Express brand (Navy Blue primary, Orange accent, White background) supporting both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration file with extended theme settings matching the Navixa Express color scheme and design system."
+}

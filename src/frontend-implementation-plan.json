@@ -1,0 +1,23 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add UPI QR code payment integration",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Display the uploaded UPI QR code image in the Pre-Payment section as a static asset",
+      "acceptanceCriteria": [
+        "The uploaded QR code image is displayed in the Pre-Payment section",
+        "Image is properly sized and centered for easy scanning",
+        "Image loads from frontend/public/assets/generated/upi-qr-code.png"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/PrePayment.tsx",
+          "operation": "modify",
+          "description": "Add an <img> element to render the UPI QR code from frontend/public/assets/generated/upi-qr-code.png.dim_400x400. Ensure the image is properly sized (e.g., max-width for mobile responsiveness) and centered within the Pre-Payment section. Maintain existing Pre-Payment section structure and instructions. Do not modify the UPI ID (navixaexpress@indie) or other payment instructions."
+        }
+      ]
+    }
+  ]
+}

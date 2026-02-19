@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Empty Motoko actor file with no functionality implemented.",
+  "feature_evidence.json": "Feature evidence report documenting the implementation of UPI QR code display in PrePayment component, referencing the static asset at frontend/public/assets/generated/upi-qr-code.png.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of all frontend source files describing the structure and functionality of the Navixa Express courier booking application.",
+  "frontend/index.css": "Tailwind CSS configuration with custom OKLCH color variables for light and dark themes, defining the Navixa Express brand colors (Navy Blue primary, Orange accent).",
+  "frontend/index.html": "HTML entry point that loads the React application into a root div and references the main TypeScript module.",
+  "frontend/src/App.tsx": "Root React component that composes the entire application layout with ThemeProvider, Header, Hero, About, Services, PrePayment, BookingForm, Footer, and Toaster components.",
+  "frontend/src/components/About.tsx": "About section component displaying Navixa Express company information with four value proposition cards featuring icons for established service, customer count, quality focus, and growing network.",
+  "frontend/src/components/BookingForm.tsx": "Comprehensive booking form component with validation that collects sender, receiver, and shipment details, then redirects to WhatsApp with a pre-formatted booking message.",
+  "frontend/src/components/Footer.tsx": "Footer component with four columns displaying company info, quick navigation links, contact details (phone, WhatsApp, email), and physical address in Dehu, Pune with Caffeine.ai attribution.",
+  "frontend/src/components/Header.tsx": "Sticky header component with Navixa Express branding, navigation menu, and CTA buttons for WhatsApp contact and smooth-scrolling to the booking form.",
+  "frontend/src/components/Hero.tsx": "Hero section component with headline, CTA buttons for booking/tracking/WhatsApp, and statistics display showing 50+ clients, PAN India coverage, and 24/7 support.",
+  "frontend/src/components/PrePayment.tsx": "Pre-payment section displaying UPI QR code and UPI ID (navixaexpress@indie) with copy-to-clipboard functionality and payment instructions for prepaid customers.",
+  "frontend/src/components/Services.tsx": "Services section component displaying a grid of seven service cards including courier booking, PAN India delivery, AWB generation, tracking, RTO/COD returns, pincode availability, and manual support.",
+  "frontend/src/hooks/useActor.ts": "Custom React hook that manages ICP backend actor creation with Internet Identity authentication, automatically invalidating dependent queries when identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context provider and hook for Internet Identity authentication, managing login state, identity persistence, and AuthClient lifecycle with configurable options.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file indicating backend queries are not used; all functionality is client-side with WhatsApp integration.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom CSS variables defining a navy blue and orange color theme for both light and dark modes using OKLCH color space.",
+  "frontend/src/main.tsx": "Application entry point that sets up React root with QueryClient and InternetIdentityProvider wrappers around the main App component.",
+  "frontend/tailwind.config.js": "Tailwind configuration defining custom color tokens using OKLCH values, container settings, border radius variables, and animation keyframes for accordion components.",
+  "project_state.json": "Project configuration for Navixa Express courier booking website with Navy Blue/Orange/White theme, featuring a comprehensive booking form that redirects to WhatsApp with pre-filled details and UPI/QR payment option. Defines 7 pending feature requests including company info, services section, booking form, WhatsApp integration, pre-payment section, CTA buttons, and mobile-responsive design."
+}

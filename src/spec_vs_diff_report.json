@@ -1,0 +1,63 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-19T18:24:29.396Z",
+  "summary": "The diff implements REQ-1 by displaying the UPI QR code image in the PrePayment component. The image is sourced from '/assets/generated/upi-qr-code.png', properly sized in a responsive container, centered, and includes accessibility attributes. The implementation matches all acceptance criteria.",
+  "missing_requirements": [],
+  "hallucinated_features": [
+    {
+      "description": "Complete courier booking website with header, hero section, about section, services section, booking form, and footer",
+      "reason": "The BuildRequest only specified adding UPI QR code payment integration to the Pre-Payment section. All other website components (Header, Hero, About, Services, BookingForm, Footer) were not requested in the BuildRequest and represent significant functionality beyond the scope.",
+      "evidence": [
+        "frontend/src/components/Header.tsx",
+        "frontend/src/components/Hero.tsx",
+        "frontend/src/components/About.tsx",
+        "frontend/src/components/Services.tsx",
+        "frontend/src/components/BookingForm.tsx",
+        "frontend/src/components/Footer.tsx",
+        "frontend/src/App.tsx"
+      ]
+    },
+    {
+      "description": "Complete backend structure with main.mo actor and hooks infrastructure",
+      "reason": "The BuildRequest was frontend-only (display QR code image). Backend files and authentication hooks were not requested.",
+      "evidence": [
+        "backend/main.mo",
+        "frontend/src/hooks/useActor.ts",
+        "frontend/src/hooks/useInternetIdentity.ts",
+        "frontend/src/hooks/useQueries.ts"
+      ]
+    },
+    {
+      "description": "Full theme system with Navy Blue and Orange color scheme",
+      "reason": "The BuildRequest constraint was to maintain existing structure. Implementing an entirely new custom theme system was not requested.",
+      "evidence": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ]
+    }
+  ],
+  "confidence": 0.95,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/About.tsx",
+    "frontend/src/components/BookingForm.tsx",
+    "frontend/src/components/Footer.tsx",
+    "frontend/src/components/Header.tsx",
+    "frontend/src/components/Hero.tsx",
+    "frontend/src/components/PrePayment.tsx",
+    "frontend/src/components/Services.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

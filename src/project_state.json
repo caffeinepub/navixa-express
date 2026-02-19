@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Professional courier booking website for Navixa Express - a courier & logistics company in Pune, India. Website includes company info (50+ businesses served), service details, comprehensive booking form with sender/receiver/shipment details, WhatsApp redirect after booking with pre-filled message, UPI/QR pre-payment option (navixaexpress@indie), and CTA buttons for booking/tracking/contact. Design: Navy Blue + Orange + White, mobile-friendly, professional logistics theme.",
+  "architectural_notes": [
+    "Form submission redirects to WhatsApp with pre-filled booking details message",
+    "No payment gateway integration - UPI/QR code payment only with manual screenshot verification",
+    "WhatsApp integration: https://wa.me/918530661581",
+    "Mobile-first responsive design required"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- UPI QR code for navixaexpress@indie payment showing IndusInd Bank logo with PhonePe icon (upi-qr-code.png)",
+  "existing_features": [
+    {
+      "id": "feature-display-the-uploaded-upi-qr-code-image-in-the-pre-payment-section-the-qr-code-should-be-rendered-as-a-static-asset-from-frontend-public-assets-generated-upi-qr-code-png",
+      "title": "Display the uploaded UPI QR code image in the Pre-Payment section. The QR code should be rendered as a static asset from frontend/public/assets/generated/upi-qr-code.png",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Company information section with Navixa Express details, contact info, about section highlighting 50+ businesses served",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Services section listing courier booking, PAN India delivery, AWB generation, tracking, RTO/COD support, pincode availability check, manual logistics support",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Comprehensive booking form with sender details (name, mobile, full address), receiver details (name, mobile, full address), shipment details (weight, boxes, type, payment type, special instructions)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "WhatsApp redirect after form submission with auto-generated message containing all booking details to https://wa.me/918530661581",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Pre-payment section with UPI ID (navixaexpress@indie) and QR code upload, instructions for payment screenshot sharing via WhatsApp",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "CTA buttons: Book Now, Track Shipment (manual support), Contact on WhatsApp",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Navy Blue + Orange + White color scheme with professional courier illustrations, mobile-friendly, trust-focused UI",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Navixa Express",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
